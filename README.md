@@ -12,15 +12,15 @@ I'm an AI engineer who turns ideas into working products: agents, retrieval, and
 <table>
 <tr>
 <td width="50%"><a href="https://kenallebih.com"><img src="assets/kenallebih.gif" width="100%" alt="kenallebih.com: questions that get people talking"></a></td>
-<td width="50%"><a href="https://kenallebih.com">**kenallebih.com**</a> is a question card game for deeper conversations, built for 30,000+ users. Pick a topic, or describe who is playing and the mood, and AI writes a deck for that group. I built it end to end, from the first card to launch.</td>
+<td width="50%"><b><a href="https://kenallebih.com">kenallebih.com</a></b> is a question card game for deeper conversations, built for 30,000+ users. Pick a topic, or describe who is playing and the mood, and AI writes a deck for that group. I built it end to end, from the first card to launch.</td>
 </tr>
 <tr>
 <td width="50%"><a href="https://borang.id"><img src="assets/borang-ai.gif" width="100%" alt="Borang AI: one sentence in, a Google Form out"></a></td>
-<td width="50%"><a href="https://borang.id">**Borang AI**</a> turns one sentence into a Google Form. Type an instruction or upload a PDF, scan, or photo. Borang extracts or writes the questions, adds answer keys and points for quizzes, and creates the form in your own Google account. Changes happen by chat.</td>
+<td width="50%"><b><a href="https://borang.id">Borang AI</a></b> turns one sentence into a Google Form. Type an instruction or upload a PDF, scan, or photo. Borang extracts or writes the questions, adds answer keys and points for quizzes, and creates the form in your own Google account. Changes happen by chat.</td>
 </tr>
 <tr>
 <td width="50%"><a href="https://1cara.dzakwan.ai.id"><img src="assets/1cara.gif" width="100%" alt="1cara: six APIs behind one key"></a></td>
-<td width="50%"><a href="https://1cara.dzakwan.ai.id">**1cara**</a> puts six APIs behind one key. Turn web pages, documents, and recordings into clean text, search by meaning, read text aloud, and chat, all with the same key. Each API has a playground to try before writing any code. <a href="https://1cara.dzakwan.ai.id/docs">Read the docs</a>.</td>
+<td width="50%"><b><a href="https://1cara.dzakwan.ai.id">1cara</a></b> puts six APIs behind one key. Turn web pages, documents, and recordings into clean text, search by meaning, read text aloud, and chat, all with the same key. Each API has a playground to try before writing any code. <a href="https://1cara.dzakwan.ai.id/docs">Read the docs</a>.</td>
 </tr>
 </table>
 
