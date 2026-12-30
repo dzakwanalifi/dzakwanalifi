@@ -1,4 +1,4 @@
-<p><a href="https://dzakwan.ai.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img src="assets/banner-light.png" width="100%" alt="Dzakwan Alifi, AI Engineer and Product Builder"></picture></a></p>
+<p><a href="https://dzakwan.ai.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif"><img src="assets/banner-light.gif" width="100%" alt="Dzakwan Alifi, AI Engineer and Product Builder"></picture></a></p>
 
 I'm an AI engineer who turns ideas into working products: agents, retrieval, and the backend and interface around them. Now at Portcities Indonesia, building a Telegram agent that lets a logistics team ask its operations data everyday questions.
 
